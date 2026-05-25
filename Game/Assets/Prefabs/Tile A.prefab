@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 7071024271937486537}
   - component: {fileID: 2761795069900551421}
   - component: {fileID: 3137291680566942823}
-  - component: {fileID: 7529930093859488104}
   m_Layer: 0
   m_Name: Puerta Este
   m_TagString: Puerta
@@ -91,27 +90,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7529930093859488104
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 284974803099986719}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.9035894}
-  m_Center: {x: 0, y: 0, z: -0.45179474}
 --- !u!1 &353804612661989682
 GameObject:
   m_ObjectHideFlags: 0
@@ -158,7 +136,6 @@ GameObject:
   - component: {fileID: 1575814736478201717}
   - component: {fileID: 1251513936338516232}
   - component: {fileID: 3497510896377880202}
-  - component: {fileID: 6034315291264754319}
   m_Layer: 0
   m_Name: Puerta Oeste
   m_TagString: Puerta
@@ -238,27 +215,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6034315291264754319
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 637499519701411639}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.9035894}
-  m_Center: {x: 0, y: 0, z: -0.45179474}
 --- !u!1 &1165115286339309369
 GameObject:
   m_ObjectHideFlags: 0
@@ -346,6 +302,7 @@ Transform:
   m_Children:
   - {fileID: 7871011588044790746}
   - {fileID: 1577310434115189920}
+  - {fileID: 4054764887756500761}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: -90}
 --- !u!33 &1607943103657791034
@@ -597,7 +554,6 @@ GameObject:
   - component: {fileID: 7167237053937610139}
   - component: {fileID: 6202894728857869471}
   - component: {fileID: 7366526751933176676}
-  - component: {fileID: 6617879226215469654}
   m_Layer: 0
   m_Name: Puerta Sur
   m_TagString: Puerta
@@ -677,27 +633,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6617879226215469654
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4306058416639800748}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.9035894}
-  m_Center: {x: 0, y: 0, z: -0.45179474}
 --- !u!1 &4886812436762606603
 GameObject:
   m_ObjectHideFlags: 0
@@ -751,6 +686,73 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4.45, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &6989180332749798829
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4054764887756500761}
+  - component: {fileID: 6957134490221603083}
+  - component: {fileID: 5448471576958572458}
+  m_Layer: 0
+  m_Name: Fronteras
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4054764887756500761
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6989180332749798829}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6487383494514887803}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6957134490221603083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6989180332749798829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8605ab0c0a70f2b4ca20474b59ab312d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Puertas
+  distanciaFrontera: 5
+--- !u!65 &5448471576958572458
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6989180332749798829}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10.5, y: 1, z: 10.5}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &7083805675126498348
 GameObject:
   m_ObjectHideFlags: 0
@@ -762,7 +764,6 @@ GameObject:
   - component: {fileID: 4289905784194694033}
   - component: {fileID: 7337943906146696008}
   - component: {fileID: 4475506838043416672}
-  - component: {fileID: 1052910863800143290}
   m_Layer: 0
   m_Name: Puerta Norte
   m_TagString: Puerta
@@ -842,27 +843,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1052910863800143290
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7083805675126498348}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.9035894}
-  m_Center: {x: 0, y: 0, z: -0.45179474}
 --- !u!1 &7240966537386510081
 GameObject:
   m_ObjectHideFlags: 0

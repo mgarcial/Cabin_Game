@@ -9,8 +9,4 @@ public class TilesSO : ScriptableObject
     public int xNeg;
     public int yPos;
     public int yNeg;
-    public TilesSO[] vecinos_xPos;
-    public TilesSO[] vecinos_xNeg;
-    public TilesSO[] vecinos_yPos;
-    public TilesSO[] vecinos_yNeg;
 }

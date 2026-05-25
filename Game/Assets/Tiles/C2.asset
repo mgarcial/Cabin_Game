@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efa5c19e82716f344bc90e27131a92fb, type: 3}
+  m_Name: C2
+  m_EditorClassIdentifier: Assembly-CSharp::TilesSO
+  tileBase: {fileID: 1726332466506041865, guid: 1c4edd693828b9b44b1282d807ba8cbd, type: 3}
+  rotacion: 1
+  xPos: 1
+  xNeg: 0
+  yPos: 0
+  yNeg: 1
